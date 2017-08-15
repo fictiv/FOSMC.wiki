@@ -33,3 +33,14 @@ _**Note:** aluminum double sided Monster swingarms will not work without design 
 Because the FOSMC frame does not have provisions for mounting of the large Monster type footpeg brackets, Monster foot controls will not work.   S2/4R foot controls are a direct bolt-on with no modifications, and maintain the original Monster footpeg location. Multistrada/ Hyper foot controls will require a small spacer at each side of the swingarm pivot shaft and provide a slightly lower and more forward footpeg position for riders seeking more relaxed / scrambler type foot location. The swingarm pivot shaft for the specific foot control type is also required.
 
 Exhaust system that can be self supporting is required.   Because the FOSMC does not accommodate Monster style footpeg brackets with integrated muffler supports, it is recommended that an exhaust system be used that is solely supported by the engine.   On the first FOSMC bike we adapted short megaphone style mufflers to the original Monster header pipe such that no additional muffler support was required.  FOSMC bike #2 will use an aftermarket exhaust system that mounts solely to the engine and thus also requires no additional mounting provisions.
+
+## Additional Motorcycle Parts - Requirements and Suggestions
+
+There are a few non-Ducati specific parts that are used in the FOSMC construction:
+
++ **Seat from a Yamaha R6 (03-05 R6 or 06-09 R6S)** - While this may seem like an odd addition to an otherwise Ducati specific motorcycle, the R6 seat mates up to the Ducati Monster fuel tank surprisingly well and will help give the finished bike a very unique look.
+
++ **Dual rear shocks** - 12.5” to 13.5” eye-to-eye length is preferred. These are commonly available from numerous aftermarket suppliers. The most common application is on vintage “cafe” bikes and on Harley Davidson Sportster models.
+
++ **Air cleaner pods** - The FOSMC frame does not have provisions for mounting the complete air box assembly, thus individual air cleaner pods are used. The mounting diameter should be matched to your donor bike’s specific intake system.   On fuel injected bikes, two adapter rings may be required and are included in the CAD database. On carbureted Monster models, the front portion of the air box is removed and a support bracket (also included in the CAD database) is provided to support the battery and electrical components mounted to the rear portion of the air box which is retained.
+
