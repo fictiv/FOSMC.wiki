@@ -1,7 +1,7 @@
 # Donor Bike Requirements and Suggestions
 
 For the first two FOSMC motorcycles, we have chosen to use early Monsters (620 ie and M900) as the donor bikes.    Monsters have been Ducati's best selling model for many years, thus there is a healthy used bike market with older Monster models being relatively inexpensive and readily available.  However, other Ducati models should work equally well.
-[test](mailto:help@fictiv.com)
+
 The FOSMC design does require two assemblies that are Monster specific: the first being the fuel tank, the other is the swingarm. Should you choose to use a Ducati model other than a Monster, you will need to acquire a Monster fuel tank and Monster swingarm in addition to your donor bike.
 
 The CAD data base currently has provisions to accept mounting of component parts found on first and second generation carbureted Monsters, and fuel injected Monster models up through the 695. We have not explored the feasibility of newer generation of Monsters. Should you decide to explore other Ducati models including newer generation Monsters, please [let us know](mailto:help@fictiv.com) what you discover.
